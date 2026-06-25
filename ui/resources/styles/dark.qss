@@ -1,0 +1,14 @@
+QMainWindow {
+    background-color: #1a1a2e;
+}
+QPushButton {
+    background-color: #16213e;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+QPushButton:hover {
+    background-color: #0f3460;
+}
